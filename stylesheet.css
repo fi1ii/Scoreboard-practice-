@@ -1,0 +1,258 @@
+@font-face {
+  font-family: 'SevenSegmentDisplay';
+  src: url('/fonts/SevenSegmentDisplay.ttf') format('truetype');
+}
+
+.scoreboard-number {
+  font-family: 'SevenSegmentDisplay', sans-serif;
+  color: orange;  
+  letter-spacing: 4px;
+  font-size: 4rem;
+}
+
+
+
+.scoreboard-number {
+  font-family: 'Digital-7', sans-serif;
+  color: orange;
+  font-size: 4rem;
+  letter-spacing: 4px;
+}
+
+body{
+    text-align: center;
+    margin: 0px;
+    background-color: #222;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    margin: 100px auto;
+    max-width: 800px;
+    border: 2px solid rgb(14, 13, 12);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    overflow: hidden;
+    padding: 10px;
+    
+}
+
+.home, .guest {
+
+    display: block;
+    height: 275px;
+    padding: 15px;
+    width: 180px;
+    margin: 20px 10px;
+    overflow: cover;
+    
+    
+}
+
+.home-points, .guest-points{
+    padding: 20px 0;
+    width: 150px;
+    height: 90px;
+    margin: 5px 0;
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.second-ctnr{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.time{
+    height: 30px;
+    width: 300px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    font-size: large;
+    border-radius: 10px;
+}
+
+#period-containor{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px auto;
+
+}
+
+.scoreboard-number  {
+    margin-bottom: 10px;
+}
+
+
+.plus_one{
+    margin-bottom: 10px;
+}
+
+
+.period{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    margin-bottom: 10px auto;
+    height: 50px;
+    padding: 5px 10px;
+    width: 40px;
+    border-radius: 10px;
+ 
+}
+
+.fauls-home, .fauls-guest{
+    margin: 10px auto;
+    width: 80px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    
+}
+.fauls-home-num, .fauls-guest-num{
+    margin: 0px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 60px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 10px;
+
+}  
+
+.fauls-container{
+    width: 140px;
+    display: block;
+    justify-content: space-evenly;
+    
+}
+
+.fauls-center{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    overflow: hidden;
+}
+.start {
+    margin: 20px 5px 0px 5px;
+}
+
+.btns{
+    margin: 10px 5px ;
+    display: flex;
+    justify-content: center;
+   
+}
+
+
+.btn-time {
+    margin: 0 0 0 5px;
+    padding: 3px 10px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: orangered
+}
+
+
+/* Make the main container centered horizontally */
+.container {
+  margin: 100px auto;
+  max-width: 900px;
+  border: 2px solid #0e0d0c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+
+.home, .guest {
+  width: 200px;
+  text-align: center;
+}
+
+
+.center-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.center .time {
+  width: 220px;
+  height: 70px;
+  font-size: 2rem;
+  background-color: #000;
+  border-radius: 10px;
+  margin: 10px 0;
+  border: 2px solid orange;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#period-containor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.period {
+  font-size: 2rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  border: 2px solid orange;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 10px 0;
+}
+
+
+.fauls-center {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.fauls-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-points, .guest-points {
+  background-color: #000;
+  border: 2px solid orange;
+  border-radius: 10px;
+  font-size: 5rem;
+  width: 160px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+

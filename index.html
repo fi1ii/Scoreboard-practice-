@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scoreboard</title>
+  <link rel="stylesheet" href="stylesheet.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+  <div class="container">
+
+    <div class="home">
+      <h1>HOME</h1>
+      <div id="points" class="home-points scoreboard-number">0</div>
+        <div class="btn-1">
+          <button class="masuno btn-time"onclick="homePlusOne()"> + 1 </button>
+          <button class="plus_two btn-time" onclick="homePlusTwo()"> + 2 </button>
+          <button class="plus_three btn-time" onclick="homePlusThree()"> + 3 </button>
+          <button class="home-reset btn-time" onclick="homeResetScore()"> reset </button>
+
+
+        </div>
+    </div>
+
+
+      <div class="center-container">
+            <div class="center">
+              <div>
+                <button class="timer btn-time">Start</button>
+                <button class="stop btn-time">Stop</button>
+              </div>
+              <div class="time scoreboard-number">12:00</div>
+            </div>
+
+            <div id="period-containor">
+
+                <div><p>PERIOD</p></div>
+                <div id="periods" class="period scoreboard-number">0</div>
+                <div>
+                <button onclick="period()" class="btn-time"> + 1 </button>
+                <button onclick="periodReset()" class="btn-time">reset</button>
+                </div>
+            </div>
+
+          <div class="fauls-center">
+            
+            <div class="fauls-container">
+              <div class="fauls-home"> Home Fauls</div>
+              <div id="home-fauls"  class="fauls-home-num scoreboard-number">0</div>
+              <div class="btns">
+                <button onclick="homeFauls()" class="btn-time"> + 1 </button>
+                <div>
+                <button  onclick="homeFaulsReset()" class="btn-time">reset</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="fauls-container">
+
+              <div class="fauls-guest">Guest Fauls</div>
+              <div id="guest-fauls" class="fauls-guest-num scoreboard-number">0</div>
+              <div class="btns">
+                <button onclick="guestFauls()" class="btn-time"> + 1 </button>
+                <div>
+                  <button onclick="guestFoulsReset()" class="btn-time">reset</button>
+                </div>
+              </div>  
+
+            </div>
+
+          </div>
+
+      </div>
+
+    <div class="guest">
+
+      <h1>GUEST</h1>
+        <div id="puntos-visita"class="guest-points scoreboard-number">0</div>
+        <div class="btn-2">
+          <button class="masuno btn-time"onclick="guestPlusOne()"> + 1 </button>
+          <button class="plus_two btn-time" onclick="guestPlusTwo()"> + 2 </button>
+          <button class="plus_three btn-time" onclick="guestPlusThree()"> + 3 </button>
+          <button class=" btn-time" onclick="guestResetScore()"> reset </button>
+        </div>
+    </div>
+  </div>
+</body>
+<script src="script.js" defer></script>
+</html>
